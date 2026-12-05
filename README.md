@@ -14,6 +14,7 @@ If you find this project useful, star it, I will be grateful!
 - [About](#about)
 - [Table of Contents](#table-of-contents)
 - [Roadmap](#roadmap)
+- [Requirements](#requirements)
 - [Installation](#installation)
   - [Install via OpenUPM](#install-via-openupm)
   - [Install via Git URL](#install-via-git-url)
@@ -34,6 +35,15 @@ If you find this project useful, star it, I will be grateful!
 | :rocket:  | Reduce memory allocation |
 | :pushpin: | Completely docs          |
 
+## Requirements
+
+| AddressablesMaster | Addressables | Unity |
+| :----------------- | :----------- | :---- |
+| 2.x | 2.9.1+ | 2023.1+ |
+| 1.x | 1.6+ (Sync API needs 1.17+) | 2018.3+ |
+
+[UniTask](https://github.com/Cysharp/UniTask) is optional, see [Intro](#intro).
+
 ## Installation
 
 ### Install via OpenUPM
@@ -51,10 +61,12 @@ Open `Packages/manifest.json` with your favorite text editor. Add the following 
 ```json
 {
   "dependencies": {
-    "com.inc8877.addressables-master": "https://github.com/inc8877/AddressablesMaster.git",
-   }
+    "com.inc8877.addressables-master": "https://github.com/inc8877/AddressablesMaster.git#v2.0.0"
+  }
 }
 ```
+
+Drop `#v2.0.0` to track the latest commit, or use `#v1.0.2` on Unity versions older than 2023.1.
 
 ## How to use
 

@@ -4,7 +4,7 @@
 
 ### Changed
 
-- **Breaking:** requires `com.unity.addressables` 2.9.1 (Unity 6)
+- **Breaking:** requires `com.unity.addressables` 2.9.1 (Unity 2023.1+)
 
 ### Fixed
 
