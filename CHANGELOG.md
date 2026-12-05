@@ -1,5 +1,16 @@
 # Changelog
 
+# v2.0.0
+
+### Changed
+
+- **Breaking:** requires `com.unity.addressables` 2.9.1 (Unity 6)
+
+### Fixed
+
+- Duplicated `ReleaseHandleOnDestroy` components on one object (#2)
+- Obsolete `GetInstanceID` warning
+
 # v1.0.2
 
 ### Added
